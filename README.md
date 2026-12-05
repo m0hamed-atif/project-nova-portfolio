@@ -4,7 +4,7 @@
 
 **An interactive portfolio project for apparel production planning.** It brings three planning inputs into one browser workspace so planners can prioritize late orders, explain changes between WIP snapshots, and trace merchandise exceptions to individual purchase orders.
 
-[Launch the live demo](https://m0hamed-atif.github.io/project-nova-supply-chain-intelligence/) · [Read the case study (PDF)](docs/case-study.pdf) · [Download the project](https://github.com/m0hamed-atif/project-nova-supply-chain-intelligence/releases/latest)
+[Launch the live demo](https://m0hamed-atif.github.io/project-nova-supply-chain-intelligence/) · [Download the project](https://github.com/m0hamed-atif/project-nova-supply-chain-intelligence/releases/latest)
 
 ![Order and Planning overview with production workload, delivery months, and warehouse stock](docs/screenshots/order-planning.png)
 
