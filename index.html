@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Nova | Supply Chain &amp; Production Intelligence</title>
+<link rel="icon" href="assets/branding/favicon.svg">
+<style>
+:root{color-scheme:light;--ink:#0f172a;--blue:#1d4ed8;--line:#dbe5f1;--quiet:#465976}*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--blue)}a:focus-visible{outline:3px solid #d97706;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 2.5rem));margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem}header img{width:135px;height:auto;display:block}.hero{padding:clamp(2.5rem,7vw,5rem) 0 2.5rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,4vw,3rem);align-items:center}h1{font-size:clamp(2.15rem,4vw,3.75rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 1rem}h2{line-height:1.2}.lede,footer{color:var(--quiet)}.preview{width:100%;display:block;border:1px solid var(--line);border-radius:12px;background:white}.links{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.35rem 0}.button{padding:.7rem 1rem;border:1px solid var(--blue);border-radius:7px;font-weight:700;text-decoration:none}.primary{background:var(--blue);color:#fff}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.grid article{background:#fff;border:1px solid var(--line);padding:1rem;border-radius:9px}.grid h3{margin:0}.grid p{margin:.35rem 0 0;color:var(--quiet)}footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0} @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html"><img src="assets/branding/logo.svg" alt="Project Nova"></a><a href="https://github.com/m0hamed-atif/project-nova-portfolio">GitHub</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div><h1>Supply Chain &amp; Production Intelligence</h1>
+<p class="lede">Track apparel production, reconcile system and planning records, and explain what changed between WIP snapshots.</p>
+<div class="links"><a class="button primary" href="demo/dashboard.html">Launch Interactive Demo</a><a class="button" href="docs/case-study.pdf">Explore the Case Study</a></div>
+<p><a href="demo/dashboard.html?mode=user">Upload Your Own Data</a> · <a href="data/sample-data.zip" download>Download Sample Data</a> · <a href="docs/user-guide.html">View Documentation</a></p>
+</div>
+<img class="preview" src="docs/screenshots/order-planning.png" alt="Order and planning view running with synthetic apparel data">
+</section>
+<section aria-labelledby="workflows"><h2 id="workflows">Planning workflows</h2>
+<div class="grid">
+<article><h3>Production priorities</h3><p>See workload and upcoming deliveries, then open the underlying purchase orders.</p></article>
+<article><h3>WIP changes and reconciliation</h3><p>Compare two snapshots and investigate unmatched or duplicate merchandise records.</p></article>
+<article><h3>Executive reporting</h3><p>Generate a management report from the dashboard’s current data and filters.</p></article>
+</div><p>Three sample inputs. Built with HTML, JavaScript, SheetJS, and IndexedDB.</p></section>
+</main>
+<footer><div class="wrap">Independent portfolio demonstration by <a href="https://www.linkedin.com/in/m0hamed-atif/">Mohamed Atif</a>. The interactive sample uses synthetic data.</div></footer>
+</body>
+</html>
